@@ -620,6 +620,33 @@ export default function JarvisDashboard() {
               <span>Home</span>
             </Link>
 
+            <button
+              type="button"
+              onClick={handleLogout}
+              disabled={loggingOut}
+              title="Logout"
+              aria-label="Logout"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                gap: "6px",
+                padding: "9px 11px",
+                border: "1px solid rgba(248,113,113,0.3)",
+                borderRadius: "9px",
+                background: "rgba(248,113,113,0.08)",
+                color: "#f87171",
+                fontSize: "12px",
+                fontWeight: 700,
+                whiteSpace: "nowrap",
+                cursor: loggingOut ? "not-allowed" : "pointer",
+                opacity: loggingOut ? 0.6 : 1
+              }}
+            >
+              <LogOut size={16} />
+              <span>{loggingOut ? "Logging out..." : "Logout"}</span>
+            </button>
+
             <div className="jc-search">
               <Search size={15}/>
 
