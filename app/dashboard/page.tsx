@@ -9,7 +9,7 @@ import {
   Search, Bell, Settings, UserCircle, Mic, Plus, Play,
   Activity, Zap, Globe, ChevronRight,
   ArrowUpRight, Radio, Terminal, RefreshCw, X, Sparkles,
-  Trash2, Filter, LogOut
+  Trash2, Filter, LogOut, Home
 } from "lucide-react";
 
 interface Memory {
@@ -595,6 +595,30 @@ export default function JarvisDashboard() {
           </div>
 
           <div className="jc-top-tools">
+
+            <Link
+              href="/"
+              title="Go to JARVIS Home"
+              aria-label="Go to JARVIS Home"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                gap: "7px",
+                padding: "9px 12px",
+                border: "1px solid rgba(34,211,238,0.25)",
+                borderRadius: "9px",
+                background: "rgba(34,211,238,0.08)",
+                color: "#67e8f9",
+                textDecoration: "none",
+                fontSize: "12px",
+                fontWeight: 700,
+                whiteSpace: "nowrap"
+              }}
+            >
+              <Home size={16} />
+              <span>Home</span>
+            </Link>
 
             <div className="jc-search">
               <Search size={15}/>
